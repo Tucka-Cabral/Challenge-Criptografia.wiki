@@ -18,14 +18,22 @@ Ainda não havia feito o curso de Git e Github, pois não estava na lista de cur
 **Dia 2 (25/02/2024)**:
        Figma: Ainda alterando layout de tudo e deixando as paleta de cores a mão
        Escolhendo ícones e imagens
+       Git e Github: Resolvi fazer o curso e percebi que poderia ter tido sérios problemas se alterasse algo e depois quisesse voltar atrás!!! 
+                     Já tinha o Git e Github, então só precisei fazer um git init no meu diretorio local e "linkar" com o diretorio remoto. Esse só me custou algumas horas!!!
 
 **Dia 3 (26/02/2024)**:
        VSCode: Surra para os flexbox!!! Como decidir entre section e div??! Como fazer a imagem sumir e aparecer/eu odeio os diversos tamanhos de tela!!!!!
        Figma: Senti falta de um botão para limpar tudo, além do botão de copiar que pediram.
+              Observação importante em relação ao Figma. **Quem não assinatura não tem "Inspect"**. É difícil tem isso!
        Trello: Como eu queria ter olhado melhor cada um dos cards antes de começar. Dicas valiosíssimas! 
        W3School: Como não havia olhado, o W3Schools, site citado em diversas aulas, me ajudou demais.
                  Esse "tutorial" https://www.w3schools.com/css/default.asp, quase me fez chorar rsrs
        Retornando ao Trello: Essa dica é demais https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_style_display2
+       
+**Dia 4 (27/02/2024)**:
+       VSCode: Aprendi a colocar sombra rs https://www.alura.com.br/artigos/css-border-estilizando-bordas-elementos-css
+               Terminei todos os layouts.
+               Partiu Javascript (#medooooo)
 
 
  
